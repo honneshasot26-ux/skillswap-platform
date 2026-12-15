@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@layer base {
+  /* THEME 1: SOFT PASTEL (Default) */
+  :root,
+  [data-theme="pastel"] {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --bg-canvas: #FCF8FD;
+    --bg-canvas-gradient: linear-gradient(145deg, #FDF7FB 0%, #F7FAFF 52%, #F5FCF9 100%);
+    --bg-sidebar: #F5EFFB;
+    --bg-header: rgba(252, 248, 253, 0.96);
+    --bg-surface: #FFFFFF;
+    --bg-panel-tint: #FAF6FE;
+    --bg-subtle: #F2EBF9;
+    --bg-hover: #E9DDF6;
+
+    --hero-gradient: linear-gradient(135deg, #F3EAFC 0%, #FCEEF3 52%, #EAF5FC 100%);
+
+    --border-subtle: #E6DAF3;
+    --border-strong: #D2BFE9;
+
+    --text-primary: #45404B;
+    --text-secondary: #675E72;
+    --text-muted: #867C92;
+
+    --btn-primary-bg: #7B63A6;
+    --btn-primary-hover: #695194;
+    --btn-primary-text: #FFFFFF;
+
+    --nav-active-bg: #E6DDF5;
+    --nav-active-border: #CEBBE9;
+    --nav-active-text: #453366;
+
+    /* Pastel Accents: Lavender, Blush Pink, Powder Blue, Soft Mint, Warm Peach */
+    --tone-lavender-bg: #E8DEF8;
+    --tone-lavender-border: #D1BFF1;
+    --tone-lavender-text: #513B78;
+
+    --tone-pink-bg: #FADFE7;
+    --tone-pink-border: #F2C2D2;
+    --tone-pink-text: #7D364D;
+
+    --tone-blue-bg: #DCF0FC;
+    --tone-blue-border: #BCE0F7;
+    --tone-blue-text: #2E5478;
+
+    --tone-mint-bg: #DCF3E8;
+    --tone-mint-border: #BAE3CF;
+    --tone-mint-text: #275C43;
+
+    --tone-peach-bg: #FCE7D9;
+    --tone-peach-border: #F5CBB2;
+    --tone-peach-text: #7A4829;
+
+    --star-color: #EAB668;
+    --chart-1: #B8A5DF;
+    --chart-2: #8CC9A8;
+    --chart-3: #9BC1E4;
+    --chart-4: #E8A5B8;
+    --chart-bar: #A996D6;
+
+    --shadow-card: 0 2px 14px -6px rgba(105, 81, 148, 0.10);
+    --shadow-elevated: 0 14px 32px -12px rgba(105, 81, 148, 0.20);
+    --focus-ring: #9B83C9;
+  }
+
+  /* THEME 2: CLEAN NEUTRAL */
+  [data-theme="neutral"] {
+    --bg-canvas: #FAF8F5;
+    --bg-canvas-gradient: linear-gradient(145deg, #FAF8F5 0%, #F7F4EE 100%);
+    --bg-sidebar: #F2EDE4;
+    --bg-header: rgba(250, 248, 245, 0.96);
+    --bg-surface: #FFFFFF;
+    --bg-panel-tint: #F7F3EC;
+    --bg-subtle: #EDE7DD;
+    --bg-hover: #E5DDD0;
+
+    --hero-gradient: linear-gradient(135deg, #FFFFFF 0%, #F5F0E7 100%);
+
+    --border-subtle: #E1DAD0;
+    --border-strong: #CCC3B5;
+
+    --text-primary: #2B2A29;
+    --text-secondary: #55524E;
+    --text-muted: #76706A;
+
+    --btn-primary-bg: #2B2A29;
+    --btn-primary-hover: #42403E;
+    --btn-primary-text: #FAF8F5;
+
+    --nav-active-bg: #E6DFD3;
+    --nav-active-border: #D2C8B8;
+    --nav-active-text: #2B2A29;
+
+    /* Clean Neutral Accents: Warm Ivory, Dusty Rose, Soft Beige, Muted Sage, Light Taupe */
+    --tone-lavender-bg: #EDE7DC;
+    --tone-lavender-border: #D8CFC0;
+    --tone-lavender-text: #3E3933;
+
+    --tone-pink-bg: #EFE0E0;
+    --tone-pink-border: #DFC8C8;
+    --tone-pink-text: #6B3E3E;
+
+    --tone-blue-bg: #EAE4D9;
+    --tone-blue-border: #D7CEBF;
+    --tone-blue-text: #4A433A;
+
+    --tone-mint-bg: #E1EAE2;
+    --tone-mint-border: #C8D8CA;
+    --tone-mint-text: #344F38;
+
+    --tone-peach-bg: #F3ECE1;
+    --tone-peach-border: #DED4C5;
+    --tone-peach-text: #52493F;
+
+    --star-color: #C79A52;
+    --chart-1: #B8AE9E;
+    --chart-2: #8CA891;
+    --chart-3: #C9A9A9;
+    --chart-4: #A69D8F;
+    --chart-bar: #8CA891;
+
+    --shadow-card: 0 2px 14px -6px rgba(43, 42, 41, 0.08);
+    --shadow-elevated: 0 12px 32px -12px rgba(43, 42, 41, 0.16);
+    --focus-ring: #8B8174;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--text-primary);
+    background-color: var(--bg-canvas);
+  }
+
+  body {
+    color: var(--text-primary);
+    background-color: var(--bg-canvas);
+    transition: background-color 110ms ease, color 110ms ease;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.theme-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
